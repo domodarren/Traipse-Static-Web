@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Traipse - Unlock the City</title>
+    <link data-turbolinks-track="true" href="/assets-static/application.css?hash=1239441920490313" media="all" rel="stylesheet" />
+    <script data-turbolinks-track="true" src="/assets-static/application.js?hash=0298342394024820" charset="utf-8"></script>
+    <meta content="authenticity_token" name="csrf-param" />
+    <meta content="nq7IvItgUiAlV8LRTSafkHJnfFbiap+XIlpJrO+ghgI=" name="csrf-token" />
+    <script>
+      (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+      (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+      m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+      })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+      
+      ga('create', 'UA-63535831-1', 'auto');
+      ga('send', 'pageview');
+    </script>
+  </head>
+  <body>
+    <nav class='navbar navbar-default'>
+      <div class='container'>
+        <!-- Brand and toggle get grouped for better mobile display -->
+        <div class='navbar-header'>
+          <button class='navbar-toggle collapsed' data-target='#bs-example-navbar-collapse-1' data-toggle='collapse' type='button'>
+            <span class='sr-only'>Toggle navigation</span>
+            <span class='icon-bar'></span>
+            <span class='icon-bar'></span>
+            <span class='icon-bar'></span>
+          </button>
+          <a href="index.html"><img alt="Traipse logo" class="navbar-brand" src="/assets-static/traipse-logo.jpg" />
+          </a>
+        </div>
+        <!-- Collect the nav links, forms, and other content for toggling -->
+        <div class='collapse navbar-collapse' id='bs-example-navbar-collapse-1'>
+          <ul class='nav navbar-nav navbar-right' id="sign-in-0" style="display: none;">
+            <li>
+              <a href="/user/sign_in">Sign In</a>
+            </li>
+            <li>
+              <a href="mailto:go.traipse@gmail.com">Contact Us</a>
+            </li>
+            <li id='contact'>
+              <div class='btn btn-red btn-go' data-target='#launchModal' data-toggle='modal' type='button'>
+                Are you a business?
+              </div>
+            </li>
+            <li class='dropdown'>
+              <a aria-expanded='false' aria-haspopup='true' class='dropdown-toggle' data-toggle='dropdown' href='index.html#' role='button'>
+                Leaderboards
+                <span class='caret'></span>
+              </a>
+              <ul class="dropdown-menu">
+                <li>
+                  <a href="/leaderboards">Overall</a>
+                </li>
+                <li>
+                  <a href="/areas/4/leaderboard">Abingdon</a>
+                </li>
+                <li>
+                  <a href="/areas/3/leaderboard">Augusta County, Va.</a>
+                </li>
+                <li>
+                  <a href="/areas/1/leaderboard">Downtown Staunton</a>
+                </li>
+                <li>
+                  <a href="/areas/6/leaderboard">Suffolk</a>
+                </li>
+                <li>
+                  <a href="/areas/2/leaderboard">Wellesley College Campus</a>
+                </li>
+              </ul>
+            </li>
+          </ul>
+          
+          <ul class="nav navbar-nav navbar-right" id="sign-in-1" style="display: none;">
+            <li>
+              <a href="/locations/new">Submit a Stop</a>
+            </li>
+            <li>
+              <a href="/locations">View Your Stops</a>
+            </li>
+            <li class="dropdown">
+              <a aria-expanded="false" aria-haspopup="true" class="dropdown-toggle" data-toggle="dropdown" href="#" role="button">Leaderboards
+                <span class="caret"></span>
+              </a>
+              <ul class="dropdown-menu">
+                <li>
+                  <a href="/leaderboards">Overall</a>
+                </li>
+                <li>
+                  <a href="/areas/4/leaderboard">Abingdon</a>
+                </li>
+                <li>
+                  <a href="/areas/3/leaderboard">Augusta County, Va.</a>
+                </li>
+                <li>
+                  <a href="/areas/1/leaderboard">Downtown Staunton</a>
+                </li>
+                <li>
+                  <a href="/areas/6/leaderboard">Suffolk</a>
+                </li>
+                <li>
+                  <a href="/areas/2/leaderboard">Wellesley College Campus</a>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <a data-method="delete" href="/user/sign_out" rel="nofollow">Sign out</a>
+            </li>
+          </ul>
+          
+          <ul class="nav navbar-nav navbar-right" id="sign-in-2" style="display: none;">
+            <li>
+              <a href="/tours">Tours</a>
+            </li>
+            <li>
+              <a href="/locations">Locations</a>
+            </li>
+            <li>
+              <a href="/challenges">Challenges</a>
+            </li>
+            <li class="dropdown">
+              <a aria-expanded="false" aria-haspopup="true" class="dropdown-toggle" data-toggle="dropdown" href="#" role="button">
+                Leaderboards
+                <span class="caret"></span>
+              </a>
+              <ul class="dropdown-menu">
+                <li>
+                  <a href="/leaderboards">Overall</a>
+                </li>
+                <li>
+                  <a href="/areas/4/leaderboard">Abingdon</a>
+                </li>
+                <li>
+                  <a href="/areas/3/leaderboard">Augusta County, Va.</a>
+                </li>
+                <li>
+                  <a href="/areas/1/leaderboard">Downtown Staunton</a>
+                </li>
+                <li>
+                  <a href="/areas/6/leaderboard">Suffolk</a>
+                </li>
+                <li>
+                  <a href="/areas/2/leaderboard">Wellesley College Campus</a>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <a data-method="delete" href="/user/sign_out" rel="nofollow">Sign out</a>
+            </li>
+          </ul>
+          
+          <ul class="nav navbar-nav navbar-right" id="sign-in-3" style="display: none;">
+            <li>
+              <a href="/administrator/users">Users</a>
+            </li>
+            <li>
+              <a href="/areas">Areas</a>
+            </li>
+            <li>
+              <a href="/tours">Tours</a>
+            </li>
+            <li>
+              <a href="/locations">Locations</a>
+            </li>
+            <li>
+              <a href="/challenges">Challenges</a>
+            </li>
+            <li class="dropdown">
+              <a aria-expanded="false" aria-haspopup="true" class="dropdown-toggle" data-toggle="dropdown" href="#" role="button">
+                Leaderboards
+                <span class="caret"></span>
+              </a>
+              <ul class="dropdown-menu">
+                <li>
+                  <a href="/leaderboards">Overall</a>
+                </li>
+                <li>
+                  <a href="/areas/4/leaderboard">Abingdon</a>
+                </li>
+                <li>
+                  <a href="/areas/3/leaderboard">Augusta County, Va.</a>
+                </li>
+                <li>
+                  <a href="/areas/1/leaderboard">Downtown Staunton</a>
+                </li>
+                <li>
+                  <a href="/areas/6/leaderboard">Suffolk</a>
+                </li>
+                <li>
+                  <a href="/areas/2/leaderboard">Wellesley College Campus</a>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <a data-method="delete" href="/user/sign_out" rel="nofollow">Sign out</a>
+            </li>
+          </ul>
+          
+          
+        </div>
+      </div>
+    </nav>
+    <div aria-hidden='true' aria-labelledby='launchModalLabel' class='modal fade' id='launchModal' role='dialog' tabindex='-1'>
+      <div class='modal-dialog'>
+        <div class='modal-content'>
+          <div class='modal-header'>
+            <button class='close' data-dismiss='modal' type='button'>
+              <span aria-hidden='true'>×</span>
+              <span class='sr-only'>Close</span>
+            </button>
+            <h2 class='modal-title' id='launchMocalLabel'>
+              <strong>Traipse for Businesses</strong>
+            </h2>
+          </div>
+          <div class='modal-body'>
+            <p>Traipse connects potential customers to your business. Don’t just put an ad in front of them – get them in your door! When a Traipse stop is located at a business, the app user or group of users has to come inside to solve a riddle or puzzle, designed to expose them to your offerings while not interfering with your operations. And there’s no time factor for the game, so no disincentive for them to stick around and browse, or maybe even buy something! Between April and September 2015, there is no cost to businesses for participating. If you're a business in the Staunton, Virginia area, contact us to be considered for one of our tours.</p>
+            <p>Contact: <a href="mailto:go.traipse@gmail.com">go.traipse@gmail.com</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id='mobile-landing-one'>
+      <div class='jumbotron'>
+        <div class='container'>
+          <div class='row'>
+            <div class='col-md-6'>
+              <h1>Unlock the city <br> with Traipse</h1>
+              <p>Explore streetscapes, historic landmarks, and locally-owned businesses while challenging your brain with fun puzzles and clues.</p>
+              <div class='app-store-container'>
+                <a href="https://itunes.apple.com/us/app/traipse/id976039827?mt=8"><img alt="App store" src="/assets-static/app-store.png" />
+                </a>
+                <a href="https://play.google.com/store/apps/details?id=co.traipse.app&amp;hl=en"><img alt="Google play" src="/assets-static/google-play.png" />
+                </a>
+              </div>
+            </div>
+            <div class='col-md-6'></div>
+          </div>
+        </div>
+      </div>
+      <div class='benefit1'>
+        <div class='container'>
+          <div class='text-center'>
+            <h2 id='one'>traipse /trāps/ verb: to walk around casually without a specific direction, especially for pleasure.</h2>
+            <hr>
+          </div>
+          <div class='feature-group'>
+            <div class='row'>
+              <div class='col-md-4'>
+                <div class='feature-container'>
+                  <img alt="Map" src="/assets-static/map.svg" />
+                  <h3>Take your brain for a walk</h3>
+                  <p>Traipse leads you on a themed tour of a historic business district, stopping along the way to learn interesting facts and complete riddles, brain-teasers, and other puzzles based on your surroundings.</p>
+                </div>
+              </div>
+              <div class='col-md-4'>
+                <div class='feature-container'>
+                  <img alt="Sign" src="/assets-static/sign.svg" />
+                  <h3>Unlock the city</h3>
+                  <p>Traipse stops include local businesses, where if you are able to crack the code you may be rewarded with a discount or free sample!</p>
+                </div>
+              </div>
+              <div class='col-md-4'>
+                <div class='feature-container'>
+                  <img alt="Trophy" src="/assets-static/trophy.svg" />
+                  <h3>Traipse anytime <br> with anyone</h3>
+                  <p>Use Traipse for a date night, bar crawl, shopping day, foodie adventure, kid-friendly activity, or history-themed team building exercise. Compete with or against friends to earn the highest Traipse scores!</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class='benefit2'>
+        <div class='container'>
+          <div class='row'>
+            <div class='col-md-6'></div>
+            <div class='col-md-6'>
+              <div id='content'>
+                <h2 class='inverse'>Now in Abingdon, VA!</h2>
+                <p>In addition to our <a href="http://visitstaunton.com/" target="_blank">home city of Staunton</a>, intrepid explorers are now be able to experience Traipse in the <a href="http://visitabingdonvirginia.com/" target="_blank">historic town of Abingdon</a>.</p>
+                <p>More locales to come! <a href="mailto:go.traipse@gmail.com">Contact us</a> to get Traipse in your city.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class='partners'>
+        <h3>Traipse Partners</h3>
+        <a href="http://www.visitstaunton.com/"><img alt="Staunton logo" class="img-responsive" src="/assets-static/staunton-logo.png" />
+        </a>
+        <a href="http://stauntonfund.org/"><img alt="Sccf" class="img-responsive" src="/assets-static/sccf.jpg" />
+        </a>
+        <a href="http://www.stauntondowntown.org/"><img alt="Sdda" class="img-responsive" src="/assets-static/sdda.jpg" />
+        </a>
+        <a href="http://www.augustava.com/"><img alt="Greater augusta" class="img-responsive" src="/assets-static/greater-augusta.jpg" />
+        </a>
+        <a href="http://www.stauntondowntown.org/brightrewired/"><img alt="Bright wired" class="img-responsive" src="/assets-static/bright-wired.jpg" />
+        </a>
+      </div>
+      <div class='partners'>
+        <a href="http://abingdonmainstreet.com/"><img alt="Abingdon main street" class="img-responsive" src="/assets-static/abingdon-main-street.png" />
+        </a>
+        <a href="http://visitabingdonvirginia.com/"><img alt="Abingdon tourism" class="img-responsive" src="/assets-static/abingdon-tourism.jpg" />
+        </a>
+      </div>
+      <div class='call-to-action text-center'>
+        <div class='container'>
+          <div class='row'>
+            <div class='col-md-7'>
+              <a href="/leaderboards"><img alt="Award" src="/assets-static/award.svg" />
+              <h1>Traipse Staunton Leaderboard</h1>
+              </a>
+              <p>Traipse scores are calculated by adding points for completed stops and the bonus puzzle, and subtracting for hints taken.</p>
+                <!--
+              <a href="http://blog.traipse.co/">
+                  <img alt="Map" src="/assets-static/map.svg" /> 
+                  <h1>Traipse Blog</h1>
+              </a>
+              <p>Visit the new <a href="http://blog.traipse.co/">Traipse Blog</a>, where you can find news about new features, locations, and events. We'll also be highlighting some of the historic places, cultural attractions, and local businesses that make our Traipse communities so vibrant and interesting.</p>
+                -->
+              <div class='app-store-container'>
+                <a href="https://itunes.apple.com/us/app/traipse/id976039827?mt=8"><img alt="App store" src="/assets-static/app-store.png" />
+                </a>
+                <a href="https://play.google.com/store/apps/details?id=co.traipse.app&amp;hl=en"><img alt="Google play" src="/assets-static/google-play.png" />
+                </a>
+              </div>
+            </div>
+            <div class='col-md-4 col-md-offset-1'>
+              <a class='twitter-timeline' data-tweet-limit='3' href='https://twitter.com/TraipseApp'>Tweets by TraipseApp</a>
+              <script async='' charset='utf-8' src='https://platform.twitter.com/widgets.js'></script>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id='footer'>
+      <div class='container'>
+        <div class='row'>
+          <div class='col-md-4 col-sm-4'>
+            <p class='text-left'>© 2015 Traipse LLC. All rights reserved.</p>
+          </div>
+          <div class='col-md-4 col-sm-4' style='text-align:center'>
+            <a href="/pages/privacy_policy">Privacy Policy</a>
+            <a href="mailto:go.traipse@gmail.com" style="margin-left:6px">Contact Us</a>
+          </div>
+          <div class='col-md-4 col-sm-4'>
+            <div class='text-right'>
+              <a href="https://www.facebook.com/go.traipse?_rdr"><img alt="Facebook 48" src="/assets-static/facebook-48.png" />
+              </a>
+              <a href="https://twitter.com/traipseapp"><img alt="Twitter 48" src="/assets-static/twitter-48.png" />
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>
+      setTimeout(function(){var a=document.createElement("script");
+      var b=document.getElementsByTagName("script")[0];
+      a.src=document.location.protocol+"//script.crazyegg.com/pages/scripts/0034/4483.js?"+Math.floor(new Date().getTime()/3600000);
+      a.async=true;a.type="text/javascript";b.parentNode.insertBefore(a,b)}, 1);
+    </script>
+    <script>
+      $( document ).ready(function() {
+        var matches = document.cookie.match(/signed_in=(.)/);
+        if (typeof matches != "undefined" && matches != null && matches.length > 1) {
+          if (matches[1] == "1") {
+            $("#sign-in-1").show();
+          } else if (matches[1] == "2") {
+            $("#sign-in-2").show();
+          } else if (matches[1] == "3") {
+            $("#sign-in-3").show();
+          } else {
+            $("#sign-in-0").show();
+          }
+        } else {
+          $("#sign-in-0").show();
+        }
+        
+      });
+    </script>
+  </body>
+</html>
